@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Ejemplo de obligatorio para FIS ORT 2023."
+    />
+    <title>Planificación</title>
+    <link rel="icon" href="./favicon.ico" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="container-fluid py-4 px-3">
+      <div class="row">
+        <!-- Barra Lateral-->
+        <aside class="col-2" id="lateral-space">
+          <button id="menu-toggle" class="btn btn-primary d-none">Menú</button>
+          <nav class="nav flex-column">
+            <div class="rectangle">
+              <div class="circle">
+                <img
+                  src="/src/interface/img/ana_image.jpg"
+                  alt="Imagen de Perfil"
+                />
+              </div>
+              <a id="profile-name">Ana Rodriguez</a>
+            </div>
+            <div class="mb-5"></div>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-inicio"
+            >
+              <img
+                src="./img/icon_home_light.png"
+                alt="Icono de Inicio"
+                id="img-btn-inicio"
+                class="me-2 inconos-tam"
+              />
+              Inicio
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-planificacion"
+            >
+              <img
+                src="./img/icon_planificacion_light.png"
+                alt="Icono de Planificación"
+                id="img-btn-planificacion"
+                class="me-2 inconos-tam"
+              />
+              Planificación
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-seguimiento"
+            >
+              <img
+                src="./img/icon_seguimiento_de_alumnos_light.png"
+                alt="Icono de Seguimiento"
+                id="img-btn-seguimiento"
+                class="me-2 inconos-tam"
+              />
+              Seguimiento de Alumnos
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-alineacion"
+            >
+              <img
+                src="./img/icon_alineacion_con_anep_light.png"
+                alt="Icono de ANEP"
+                id="img-btn-alineacion"
+                class="me-2 inconos-tam"
+              />
+              Alineación con ANEP
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-gestion"
+            >
+              <img
+                src="./img/icon_gestion_de_usuarios_light.png"
+                alt="Icono de Gestion de usuarios"
+                id="img-btn-gestion"
+                class="me-2 inconos-tam"
+              />
+              Gestión de Usuarios
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-modo-oscuro"
+            >
+              Modo Oscuro
+            </button>
+            <button
+              type="button"
+              class="btn btn-light text-start btn-laterales"
+              id="btn-cerrar-sesion"
+            >
+              Cerrar sesión
+            </button>
+          </nav>
+        </aside>
+
+        <!-- Contenedor Principal -->
+        <div class="col-10 contenedor-principal">
+          <nav class="navbar navbar-expand-lg navbar-light bg-light menu">
+            <div class="container-fluid">
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+
+              <!-- Menú colapsable -->
+              <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                  <li class="nav-item">
+                    <button
+                      type="button"
+                      class="btn btn-light btn-laterales nav-link"
+                      id="btn-inicio-chico"
+                    >
+                      Inicio
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button
+                      type="button"
+                      class="btn btn-light btn-laterales nav-link"
+                      id="btn-planificacion-chico"
+                    >
+                      Planificación
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button
+                      type="button"
+                      class="btn btn-light btn-laterales nav-link"
+                      id="btn-seguimiento-chico"
+                    >
+                      Seguimiento de Alumnos
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button
+                      type="button"
+                      class="btn btn-light btn-laterales nav-link"
+                      id="btn-alineacion-chico"
+                    >
+                      Alineación con ANEP
+                    </button>
+                  </li>
+                  <li class="nav-item">
+                    <button
+                      type="button"
+                      class="btn btn-light text-start btn-laterales nav-link"
+                      id="btn-gestion-chico"
+                    >
+                      Gestión de Usuarios
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+
+          <!-- Home -->
+          <section class="secciones d-block justify-content-center" id="idHome">
+            <div class="card-container"></div>
+          </section>
+
+          <!-- Sección Planificación -->
+          <section
+            class="secciones d-flex justify-content-center"
+            id="idPlanificacion"
+          >
+            <div class="container-centered">
+              <h1 class="text-center my-4">Crear planificación</h1>
+              <div class="d-flex justify-content-center">
+                <div class="p-4 form-card">
+                  <form id="form-planificacion">
+                    <div class="d-flex mb-3 gap-3">
+                      <div style="flex: 1">
+                        <label for="materia" class="form-label"
+                          >¿Cuál la materia de tu clase?</label
+                        >
+                        <select class="form-select" id="materia" required>
+                          <option selected>Selecciona una opción</option>
+                        </select>
+                      </div>
+                      <div style="flex: 1">
+                        <label for="grado" class="form-label">Grado</label>
+                        <select class="form-select" id="grado" required>
+                          <option selected>Selecciona una opción</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="d-flex mb-3 gap-3">
+                      <div style="flex: 1">
+                        <label for="grupo" class="form-label">Grupo</label>
+                        <select class="form-select" id="grupo" required>
+                          <option selected>Selecciona un grupo</option>
+                          <option value="A">A</option>
+                          <option value="B">B</option>
+                          <option value="C">C</option>
+                          <option value="D">D</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="d-flex mb-3 gap-3">
+                      <div style="flex: 1">
+                        <label for="semana" class="form-label"
+                          >Seleccione la semana</label
+                        >
+                        <select class="form-select" id="semana" required>
+                          <option selected>Selecciona una opción</option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="criterios" class="form-label"
+                        >Criterios de logro</label
+                      >
+                      <textarea
+                        required
+                        class="form-control"
+                        id="criterios"
+                        rows="3"
+                        placeholder="Escribe los criterios de logro de tu clase"
+                      ></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="objetivos" class="form-label"
+                        >Objetivos de la semana</label
+                      >
+                      <textarea
+                        required
+                        class="form-control"
+                        id="objetivos"
+                        rows="3"
+                        placeholder="Escribe los objetivos de la semana para los estudiantes"
+                      ></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="contenidos" class="form-label"
+                        >Contenidos a tratar</label
+                      >
+                      <textarea
+                        required
+                        class="form-control"
+                        id="contenidos"
+                        rows="3"
+                        placeholder="Especifica los contenidos a tratar durante la semana"
+                      ></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="actividades" class="form-label"
+                        >Actividades programadas</label
+                      >
+                      <textarea
+                        required
+                        class="form-control"
+                        id="actividades"
+                        rows="3"
+                        placeholder="Describe las actividades que realizarás durante la semana"
+                      ></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="evaluacion" class="form-label"
+                        >Evaluación</label
+                      >
+                      <textarea
+                        required
+                        class="form-control"
+                        id="evaluacion"
+                        rows="3"
+                        placeholder="Indica cómo se evaluará el aprendizaje durante la semana"
+                      ></textarea>
+                    </div>
+
+                    <button
+                      type="submit"
+                      class="btn btn-warning w-100"
+                      id="btn-crear-planificaion"
+                    >
+                      Crear planificación
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Sección Seguimiento -->
+          <section class="secciones" id="idSeguimiento">
+            <h1>Seguimiento de Alumnos</h1>
+            <p>
+              Esta función aún no está implementada. ¡Gracias por tu paciencia!
+            </p>
+          </section>
+
+          <!-- Sección Alineación -->
+          <section class="secciones" id="idAlineacion">
+            <h1>Alineación con ANEP</h1>
+            <p>
+              Esta función aún no está implementada. ¡Gracias por tu paciencia!
+            </p>
+          </section>
+
+          <!-- Sección Gestión de Usuarios -->
+          <section class="secciones" id="idGestion">
+            <h1>Gestión de Usuarios</h1>
+            <p>
+              Esta función aún no está implementada. ¡Gracias por tu paciencia!
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="main.js" type="module"></script>
+  </body>
+</html>
